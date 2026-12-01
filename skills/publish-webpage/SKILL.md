@@ -35,7 +35,7 @@ Server and Caddy: `valet web up`. The comment and dev servers are parts `comment
 Use `chrome-headless-shell` (Chrome for Testing headless build; on PATH). Load the page over plain loopback HTTP, never with certificate checks off:
 
 - preview build: `(cd .dist-dev && timeout 120 python3 -m http.server 8766 --bind 127.0.0.1 &)`, then `http://127.0.0.1:8766/<slug>/`
-- live-reload dev server (`valet web dev start`, the one at `https://<fqdn>:8443/`): `http://127.0.0.1:4340/<slug>/`
+- live-reload dev server (`valet web dev start`, the one at `https://<fqdn>/dev/`): `http://127.0.0.1:4340/dev/<slug>/`
 
 ```sh
 chrome-headless-shell --no-sandbox --hide-scrollbars --window-size=1400,1750 \
